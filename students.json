@@ -1,0 +1,30 @@
+[
+    {
+        "id": 3,
+        "name": "Sm Mohib",
+        "email": "mohib.help@gmail.com",
+        "phone": "+8801704888619",
+        "status": "Graduated"
+    },
+    {
+        "id": 4,
+        "name": "Rakib",
+        "email": "rakib@gmail.com",
+        "phone": "01937576443",
+        "status": "Active"
+    },
+    {
+        "id": 5,
+        "name": "gdf",
+        "email": "dfg@gmail.com",
+        "phone": "dfgfd",
+        "status": "On Leave"
+    },
+    {
+        "id": 6,
+        "name": "habib",
+        "email": "webflowbdc@gmail.com",
+        "phone": "0123456789",
+        "status": "Graduated"
+    }
+]
